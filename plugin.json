@@ -1,0 +1,14 @@
+{
+  "id": "builtin.llm-openai",
+  "name": "大模型协议 · OpenAI (v1 Chat & Responses HTTP/WS)",
+  "version": "3.1.1",
+  "category": "builtin",
+  "locked": false,
+  "defaultEnabled": true,
+  "routes": [],
+  "provides": [
+    "llm.dialect.openai-v1",
+    "llm.dialect.openai-chat",
+    "llm.dialect.openai-responses"
+  ]
+}
